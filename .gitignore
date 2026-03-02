@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.local
+.streamlit/secrets.toml
+temp_uploads/
+模板库/
+*.xlsx
+*.csv
+*.xls
+.DS_Store
+Thumbs.db
+*.log
+performance_test_results.txt
